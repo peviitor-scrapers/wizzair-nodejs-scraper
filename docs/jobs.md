@@ -10,8 +10,8 @@
 | Location | JUD. ILFOV, ORŞ. OTOPENI, CAL. BUCUREŞTILOR, NR.224E, AEROPORTUL INTERNAŢIONAL HENRI COANDĂ. TERMINAL PLECĂRI I. ETAJ 2. BIROUL 1. 075150 |
 | Website | [https://wizzair.com](https://wizzair.com) |
 | Careers | [https://careers.wizzair.com](https://careers.wizzair.com) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-18T12:12:26.150Z_
+_Generated: 2026-12-19T11:39:41.270Z_
