@@ -7,11 +7,11 @@
 | CIF | 46966293 |
 | Brand | Wizz Air |
 | Status | activ |
-| Location | JUD. ILFOV, ORŞ. OTOPENI, CAL. BUCUREŞTILOR, NR.224E, AEROPORTUL INTERNAŢIONAL HENRI COANDĂ. TERMINAL PLECĂRI I. ETAJ 2. BIROUL 1. 075150 |
+| Location | JUD. MUREŞ, SAT VIDRASĂU ORŞ. UNGHENI,  , AEROPORTUL TRANSILVANIA - TÂRGU MUREŞ. TERMINAL VECHI. ETAJ 1 - ZONA PUBLICĂ CONTROLATĂ. SPAŢIUL CU NUMĂRUL 49 |
 | Website | [https://wizzair.com](https://wizzair.com) |
 | Careers | [https://careers.wizzair.com](https://careers.wizzair.com) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-21T14:32:15.343Z_
+_Generated: 2026-12-22T13:49:06.225Z_
