@@ -10,8 +10,8 @@
 | Location | JUD. MUREŞ, SAT VIDRASĂU ORŞ. UNGHENI,  , AEROPORTUL TRANSILVANIA - TÂRGU MUREŞ. TERMINAL VECHI. ETAJ 1 - ZONA PUBLICĂ CONTROLATĂ. SPAŢIUL CU NUMĂRUL 49 |
 | Website | [https://wizzair.com](https://wizzair.com) |
 | Careers | [https://careers.wizzair.com](https://careers.wizzair.com) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-23T13:18:55.068Z_
+_Generated: 2026-12-24T13:28:06.963Z_
